@@ -109,5 +109,3 @@ cur.addEventListener('mouseout', function(){
   cursorinner.style.visibility="hidden";
 });
 
-
-

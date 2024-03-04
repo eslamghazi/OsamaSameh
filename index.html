@@ -10,6 +10,7 @@
       <link rel="stylesheet" href="assets/css/super-classes.css">
       <link rel="stylesheet" href="assets/css/style.css">
       <link rel="stylesheet" href="assets/css/mobile.css">
+      <script src="https://unpkg.com/micromodal/dist/micromodal.min.js"></script>
       <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
       <link rel="icon" href="favicon.ico" type="image/x-icon">
    
@@ -64,15 +65,15 @@
                   <!--banner-start-->
                   <div class="footer-social-icon banner-social-icon mb-0">
                      <ul class="mb-0 list-unstyled">
-                        <!-- <li class="">
-                           <a href="https://www.behance.net/"><i class="fab fa-behance d-flex align-items-center justify-content-center"></i></a>
-                        </li> -->
+                        <li class="">
+                           <a href="https://www.behance.net/Osama-Sameh"><i class="fab fa-behance d-flex align-items-center justify-content-center"></i></a>
+                        </li>
                         <li class="mt-3 mb-3">
                            <a href="https://www.facebook.com/osamahsameh"><i class="fab fa-facebook d-flex align-items-center justify-content-center ml-0 mr-0 "></i></a>
                         </li>
-                        <!-- <li class="">
-                           <a href="https://www.linkedin.com/"><i class="fab fa-linkedin-in d-flex align-items-center justify-content-center"></i></a>
-                        </li> -->
+                        <li class="">
+                           <a href="https://www.linkedin.com/in/osama-sameh-878895278"><i class="fab fa-linkedin-in d-flex align-items-center justify-content-center"></i></a>
+                        </li>
                      </ul>
                   </div>
                   <div class="banner-con text-lg-left text-center">
@@ -364,395 +365,133 @@
                <h2 class="mb-0 text-white">Check My Portfolio</h2>
             </div>
             <div id="myBtnContainer" class="text-center">
-               <button class="active active_button" onclick="filterSelection('all')"> All </button>
-               <button class="" onclick="filterSelection('Publications')">Publications </button>
-               <button class="" onclick="filterSelection('Social-media')">Social-media Designs</button>
-               <button class="" onclick="filterSelection('Manipulation')"> Photo Manipulations </button>
-               <button class="" onclick="filterSelection('Logo')">Logos</button>
-               <button class="" onclick="filterSelection('Thumbnails')">Thumbnails</button>
+               <!-- <button class="active active_button" onclick="filterSelection('all')"> All </button> -->
+               <button class="active active_button" onclick="filterSelection('Visual-Identity')"> Visual Identity </button>
+               <button class="" onclick="filterSelection('Photo-Manipulation')"> Photo Manipulation </button>
+               <button class="" onclick="filterSelection('Tutorials')"> Tutorial Designs </button>
+               <button class="" onclick="filterSelection('Social-Media-Designs')"> Social Media Designs </button>
+               <button class="" onclick="filterSelection('volunteering')"> volunteering Designs </button>
             </div>
          </div>
       </section>
       <!-- portfolio section -->
       <!-- portfolio section -->
 
-      <!-- Publications Portofolio -->
-      <!-- Publications Portofolio -->
       <section class="w-100 float-left portfolio-body-con">
          <div class="container">
             <div class="portfolio-img-con position-relative w-100 float-left wow fadeInUp" >
-               <div class="filterDiv Publications position-relative">
-                  <a >
-                     <div class="portfolio-img position-relative">
-                        <figure>
-                           <img src="assets/image/Publications/cover1.png" alt="portfolio-img1" class="img-fluid"> 
-                        </figure>
+
+               <!-- Visual-Identity Portofolio -->
+               <!-- Visual-Identity Portofolio -->
+
+               <div class="filterDiv Visual-Identity position-relative card p-0" style="background: #f0f8ff ; border-radius: 18px; cursor: pointer; width: 330px;">
+                  <a data-toggle="modal" data-target="#modalDental">
+                   
+                     <img src="assets/image/Visual-Identity/Dental Scan/Dental-Scan-project.png" alt="portfolio-img1" class="card-img-top img-fluid" style="border-radius: 18px;"> 
+
+                     <div class="card-body">
+                       <h5 class="card-title text-primary mb-0">Dental Scan | دينتال سكان</h5>
                      </div>
                   </a>
-                     <div class="portfolio-img-content text-left">
-                        <div class="portfolio-img-title d-inline-block">
-                           <h4>Chemistry Book Cover</h4>
-                           <p>Chemistry book for well-known chemistry teacher...</p>
-                        </div>
-                     <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalWPWAF-icon">
-                      <i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i>
-                  </a>  -->
-                  </div>
+                   </div>
                   
-               </div>
-               <div class="filterDiv Publications position-relative">
-                  <a >
-                     <div class="portfolio-img position-relative">
-                        <figure>
-                           <img src="assets/image/Publications/Africa.jpg" alt="portfolio-img1" class="img-fluid"> 
-                        </figure>
+               <!-- Photo-Manipulation Portofolio -->
+               <!-- Photo-Manipulation Portofolio -->
+
+               <div class="filterDiv Photo-Manipulation position-relative card p-0 mr-5" style="background: #e79aff57 ; border-radius: 18px; cursor: pointer; width: 330px;">
+                  <a data-toggle="modal" data-target="#modalPhotoManipulationI">
+                           <img src="assets/image/Photo Manipulation/Photo manipulation I/photo-manipulation-thumbnail-I.jpg" alt="portfolio-img1" class="card-img-top img-fluid" style="border-radius: 18px;"> 
+
+                     <div class="card-body">
+                       <h5 class="card-title mb-0" style="color: #07003B;">Photo Manipulation I</h5>
                      </div>
                   </a>
-                     <div class="portfolio-img-content text-left">
-                        <div class="portfolio-img-title d-inline-block">
-                           <h4 >WELCOME AFRICA</h4>
-                           <p >Tikki Project (company working in Tech Field)...</p>
-                        </div>
-                     <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio2-icon">
-                     <i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i>
-                     </a> -->
+                   </div>
+
+               <div class="filterDiv Photo-Manipulation position-relative card p-0 mr-5" style="background: #e79aff57 ; border-radius: 18px; cursor: pointer; width: 330px;">
+               <a data-toggle="modal" data-target="#modalPhotoManipulationII">
+                        <img src="assets/image/Photo Manipulation/Photo manipulation II/photo-manipulation-thumbnail-II.jpg" alt="portfolio-img1" class="card-img-top img-fluid" style="border-radius: 18px;"> 
+
+                  <div class="card-body">
+                     <h5 class="card-title mb-0" style="color: #07003B;">Photo Manipulation II</h5>
                   </div>
-                  
-               </div>
-               <div class="filterDiv Publications position-relative">
-                  <a >
-                     <div class="portfolio-img position-relative">
-                        <figure>
-                           <img src="assets/image/Publications/cover2.png" alt="portfolio-img1" class="img-fluid"> 
-                        </figure>
+               </a>
+                  </div>
+               
+
+               <div class="filterDiv Photo-Manipulation position-relative card p-0" style="background: #e79aff57 ; border-radius: 18px; cursor: pointer; width: 330px;">
+               <a data-toggle="modal" data-target="#modalAnimalMadeWithBlue">
+                        <img src="assets/image/Photo Manipulation/animal-made-with-blue/animal-made-with-blue-thumbnail.jpg" alt="portfolio-img1" class="card-img-top img-fluid" style="height: 302px;border-radius: 18px;"> 
+
+                  <div class="card-body">
+                     <h5 class="card-title mb-0" style="color: #07003B;">Animal made with glow effects only</h5>
+                  </div>
+               </a>
+                  </div>
+               
+               <!-- Tutorials Portofolio -->
+               <!-- Tutorials Portofolio -->
+
+               <div class="filterDiv Tutorials position-relative card p-0" style="background: #e79aff57 ; border-radius: 18px; cursor: pointer; width: 330px;">
+                  <a data-toggle="modal" data-target="#modalTutorials">
+                           <img src="assets/image/Tutorials/Tutorials-Thumbnail.jpg" alt="portfolio-img1" class="card-img-top img-fluid" style="border-radius: 18px;"> 
+
+                     <div class="card-body">
+                       <h5 class="card-title mb-0" style="color: #07003B;">Photo Tutorials</h5>
                      </div>
                   </a>
-                     <div class="portfolio-img-content text-left">
-                        <div class="portfolio-img-title d-inline-block">
-                           <h4>Chemistry Book Cover</h4>
-                           <p>Chemistry book for well-known chemistry teacher...</p>
-                        </div>
-                  <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio3-icon"><i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i></a> -->
-                  </div>
-                 
-               </div>
-               <div class="filterDiv Publications position-relative">
-                  <a >
-                     <div class="portfolio-img position-relative">
-                        <figure>
-                           <img src="assets/image/Publications/youth-Cert.png" alt="portfolio-img1" class="img-fluid"> 
-                        </figure>
-                     </div>
-                  </a>
-                     <div class="portfolio-img-content text-left">
-                        <div class="portfolio-img-title d-inline-block">
-                           <h4 >Certificate</h4>
-                           <p >Dr. Hazem Shoman certificate for appreciation students...</p>
-                        </div>
-                  <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio4-icon"><i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i></a> -->
-                  </div>
-                  
-               </div>
+                   </div>
 
-                     <!-- Social-media Portofolio -->
-                     <!-- Social-media Portofolio -->
+                     <!-- Social-Media-Designs Portofolio -->
+                     <!-- Social-Media-Designs Portofolio -->
 
-               <div class="filterDiv Social-media position-relative">
-                  <a >
-                     <div class="portfolio-img position-relative">
-                        <figure>
-                           <img src="assets/image/Social-media-design/amazon.jpg" alt="portfolio-img1" class="img-fluid"> 
-                        </figure>
-                     </div>
-                  </a>
-                     <div class="portfolio-img-content text-left">
-                        <div class="portfolio-img-title d-inline-block">
-                           <h4 >EID AL-Adha Offer</h4>
-                           <p >Wonderful offers at the events of Eid Al-Adha for Amazon...</p>
-                        </div>
-                  <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio5-icon"><i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i></a> -->
-                  </div>
-                  
-               </div>
-
-               <div class="filterDiv Social-media position-relative">
-                  <a >
-                     <div class="portfolio-img position-relative">
-                        <figure>
-                           <img src="assets/image/Social-media-design/Dasani.jpg" alt="portfolio-img1" class="img-fluid"> 
-                        </figure>
-                     </div>
-                  </a>
-                     <div class="portfolio-img-content text-left">
-                        <div class="portfolio-img-title d-inline-block">
-                           <h4 >Dasani Egypt</h4>
-                           <p >Advertisement for Dasani Egypt announcing how cold the water is...</p>
-                        </div>
-                  <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio5-icon"><i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i></a> -->
-                  </div>
-                  
-               </div>
-
-               <div class="filterDiv Social-media position-relative">
-                  <a >
-                     <div class="portfolio-img position-relative">
-                        <figure>
-                           <img src="assets/image/Social-media-design/ice cream.jpg" alt="portfolio-img1" class="img-fluid"> 
-                        </figure>
-                     </div>
-                  </a>
-                     <div class="portfolio-img-content text-left">
-                        <div class="portfolio-img-title d-inline-block">
-                           <h4 >Checmelon Ice-cream</h4>
-                           <p >Advertisement for watermelon-flavored ice cream in a professional Manipulation...</p>
-                        </div>
-                  <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio5-icon"><i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i></a> -->
-                  </div>
-                  
-               </div>
-
-               <div class="filterDiv Social-media position-relative">
-                  <a >
-                     <div class="portfolio-img position-relative">
-                        <figure>
-                           <img src="assets/image/Social-media-design/Omra.jpg" alt="portfolio-img1" class="img-fluid"> 
-                        </figure>
-                     </div>
-                  </a>
-                     <div class="portfolio-img-content text-left">
-                        <div class="portfolio-img-title d-inline-block">
-                           <h4 >Umrah</h4>
-                           <p >Announcement about Umrah with Dr. Hazem Shoman....</p>
-                        </div>
-                  <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio5-icon"><i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i></a> -->
-                  </div>
-                  
-               </div>
-
-               <div class="filterDiv Social-media position-relative">
-                  <a >
-                     <div class="portfolio-img position-relative">
-                        <figure>
-                           <img src="assets/image/Social-media-design/Sweety App.jpg" alt="portfolio-img1" class="img-fluid"> 
-                        </figure>
-                     </div>
-                  </a>
-                     <div class="portfolio-img-content text-left">
-                        <div class="portfolio-img-title d-inline-block">
-                           <h4 >Sweety App</h4>
-                           <p >Advertisement for a new application for selling sweets and delivering them to homes...</p>
-                        </div>
-                  <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio5-icon"><i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i></a> -->
-                  </div>
-                  
-               </div>
-
-               <div class="filterDiv Social-media position-relative">
-                  <a >
-                     <div class="portfolio-img position-relative">
-                        <figure>
-                           <img src="assets/image/Social-media-design/Sweety Design 2.jpg" alt="portfolio-img1" class="img-fluid"> 
-                        </figure>
-                     </div>
-                  </a>
-                     <div class="portfolio-img-content text-left">
-                        <div class="portfolio-img-title d-inline-block">
-                           <h4 >Sweety App</h4>
-                           <p >Advertisement for a new application for selling sweets and delivering them to homes...</p>
-                        </div>
-                  <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio5-icon"><i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i></a> -->
-                  </div>
-                  
-               </div>
-
-                     <!-- Manipulation Portofolio -->
-                     <!-- Manipulation Portofolio -->
-
-               <div class="filterDiv Manipulation position-relative">
-                  <a >
-                     <div class="portfolio-img position-relative">
-                        <figure>
-                           <img src="assets/image/Manipulation/Astronut.jpg" alt="portfolio-img1" class="img-fluid"> 
-                        </figure>
-                     </div>
-                  </a>
-                     <div class="portfolio-img-content text-left">
-                        <div class="portfolio-img-title d-inline-block">
-                           <h4 >Astronut</h4>
-                           <p >photo Manipulation for corona virus...</p>
-                        </div>
-                  <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio5-icon"><i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i></a> -->
-                  </div>
-                  
-               </div>
-
-               <div class="filterDiv Manipulation position-relative">
-                  <a >
-                     <div class="portfolio-img position-relative">
-                        <figure>
-                           <img src="assets/image/Manipulation/BOUT.jpg" alt="portfolio-img1" class="img-fluid"> 
-                        </figure>
-                     </div>
-                  </a>
-                     <div class="portfolio-img-content text-left">
-                        <div class="portfolio-img-title d-inline-block">
-                           <h4 >Bout in the sky</h4>
-                           <p >A boat floating in the clouds alone...</p>
-                        </div>
-                  <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio5-icon"><i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i></a> -->
-                  </div>
-                  
-               </div>
-
-               <div class="filterDiv Manipulation position-relative">
-                  <a >
-                     <div class="portfolio-img position-relative">
-                        <figure>
-                           <img src="assets/image/Manipulation/Jeep.jpg" alt="portfolio-img1" class="img-fluid"> 
-                        </figure>
-                     </div>
-                  </a>
-                     <div class="portfolio-img-content text-left">
-                        <div class="portfolio-img-title d-inline-block">
-                           <h4 >JEEP</h4>
-                           <p >A jeep in a quiet place...</p>
-                        </div>
-                  <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio5-icon"><i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i></a> -->
-                  </div>
-                  
-               </div>
-
-               <div class="filterDiv Manipulation position-relative">
-                  <a >
-                     <div class="portfolio-img position-relative">
-                        <figure>
-                           <img src="assets/image/Manipulation/Manipulation.jpg" alt="portfolio-img1" class="img-fluid"> 
-                        </figure>
-                     </div>
-                  </a>
-                     <div class="portfolio-img-content text-left">
-                        <div class="portfolio-img-title d-inline-block">
-                           <h4 >Photo Manipulation for nature</h4>
-                           <p >Express The beauty of nature and calm...</p>
-                        </div>
-                  <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio5-icon"><i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i></a> -->
-                  </div>
-                  
-               </div>
-
-                     <!-- Logos Portofolio -->
-                     <!-- Logos Portofolio -->
-
-                     <div class="filterDiv Logos position-relative">
-                        <a >
-                           <div class="portfolio-img position-relative">
-                              <figure>
-                                 <img src="assets/image/Logos/Sakr.png" alt="portfolio-img1" class="img-fluid"> 
-                              </figure>
+                     <div class="filterDiv Social-Media-Designs position-relative card p-0 mr-5" style="background: #f0f8ff ; border-radius: 18px; width: 330px;">
+                        <a>
+                           <img src="assets/image/Social-media-Designs/1.jpg" alt="portfolio-img1" class="card-img-top img-fluid" style="border-radius: 18px;"> 
+      
+                           <div class="card-body">
+                              <h5 class="card-title text-primary mb-0">Congratulation</h5>
+                              <p class="card-text">Chemistry teacher congratulates students on the occasion of Eid Al-Fitr.</p>
                            </div>
                         </a>
-                           <div class="portfolio-img-content text-left">
-                              <div class="portfolio-img-title d-inline-block">
-                                 <h4 >AL-SAQR LOGO</h4>
-                                 <p >A professional logo for a well-known chemistry teacher in the city of Bylla, Kafr El-Sheikh...</p>
-                              </div>
-                        <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio5-icon"><i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i></a> -->
-                        </div>
-                        
-                     </div>
-               <div class="filterDiv Logos position-relative">
-                  <a >
-                     <div class="portfolio-img position-relative">
-                        <figure>
-                           <img src="assets/image/Logos/osama.png" alt="portfolio-img1" class="img-fluid"> 
-                        </figure>
-                     </div>
-                  </a>
-                     <div class="portfolio-img-content text-left">
-                        <div class="portfolio-img-title d-inline-block">
-                           <h4 >my Logo</h4>
-                           <!-- <p >A professional logo for one of the famous Discord servers...</p> -->
-                        </div>
-                  <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio5-icon"><i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i></a> -->
-                  </div>
-                  
-               </div>
+                         </div>
 
-               <div class="filterDiv Logos position-relative">
-                  <a >
-                     <div class="portfolio-img position-relative">
-                        <figure>
-                           <img src="assets/image/Logos/osama2.png" alt="portfolio-img1" class="img-fluid"> 
-                        </figure>
-                     </div>
-                  </a>
-                     <div class="portfolio-img-content text-left">
-                        <div class="portfolio-img-title d-inline-block">
-                           <h4 >my Logo</h4>
-                           <!-- <p >A professional logo for one of the famous Discord servers...</p> -->
-                        </div>
-                  <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio5-icon"><i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i></a> -->
-                  </div>
-                  
-               </div>
-
-               <div class="filterDiv Logos position-relative">
-                  <a >
-                     <div class="portfolio-img position-relative">
-                        <figure>
-                           <img src="assets/image/Logos/logo.png" alt="portfolio-img1" class="img-fluid"> 
-                        </figure>
-                     </div>
-                  </a>
-                     <div class="portfolio-img-content text-left">
-                        <div class="portfolio-img-title d-inline-block">
-                           <h4 >LUCIFER LOGO</h4>
-                           <p >A professional logo for one of the famous Discord servers...</p>
-                        </div>
-                  <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio5-icon"><i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i></a> -->
-                  </div>
-                  
-               </div>
-
-               <div class="filterDiv Logos position-relative">
-                  <a >
-                     <div class="portfolio-img position-relative">
-                        <figure>
-                           <img src="assets/image/Logos/Lucifer.png" alt="portfolio-img1" class="img-fluid"> 
-                        </figure>
-                     </div>
-                  </a>
-                     <div class="portfolio-img-content text-left">
-                        <div class="portfolio-img-title d-inline-block">
-                           <h4 >LUCIFER LOGO 2022</h4>
-                           <p >A professional logo for one of the famous Discord servers...</p>
-                        </div>
-                  <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio5-icon"><i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i></a> -->
-                  </div>
-                  
-               </div>
-
-
-                     <!-- Thumbnails Portofolio -->
-                     <!-- Thumbnails Portofolio -->
-
-                     <div class="filterDiv Thumbnails position-relative">
-                        <a >
-                           <div class="portfolio-img position-relative">
-                              <figure>
-                                 <img src="assets/image/Thumbnails/Salmonella.jpg" alt="portfolio-img1" class="img-fluid"> 
-                              </figure>
+                     <div class="filterDiv Social-Media-Designs position-relative card p-0 mr-5" style="background: #f0f8ff ; border-radius: 18px; width: 330px;">
+                        <a>
+                           <img src="assets/image/Social-media-Designs/2.jpg" alt="portfolio-img1" class="card-img-top img-fluid" style="border-radius: 18px;"> 
+      
+                           <div class="card-body" style="height: 160px;">
+                              <h5 class="card-title text-primary mb-0">Stand With Palastine</h5>
+                              <p class="card-text">The more you buy, The more you kill.</p>
                            </div>
                         </a>
-                           <div class="portfolio-img-content text-left">
-                              <div class="portfolio-img-title d-inline-block">
-                                 <h4 >SALMONELLA</h4>
-                                 <p >Thumbnail of a scientific YouTube video covering the topic of salmonella...</p>
-                              </div>
-                        <!-- <a href="#" class="float-lg-right" data-toggle="modal" data-target="#modalporfolio5-icon"><i class="fas fa-arrow-right d-flex align-items-center justify-content-center"></i></a> -->
-                        </div>
-                        
-                     </div>
+                         </div>
+
+                     <!-- volunteering Portofolio -->
+                     <!-- volunteering Portofolio -->
+
+                     <div class="filterDiv volunteering position-relative card p-0 mr-5" style="background: #f0f8ff ; border-radius: 18px; width: 330px;">
+                        <a>
+                           <img src="assets/image/volunteering/1.jpg" alt="portfolio-img1" class="card-img-top img-fluid" style="border-radius: 18px;"> 
+      
+                           <div class="card-body">
+                              <h5 class="card-title text-primary mb-0">Umrah</h5>
+                              <p class="card-text">Announcement about Umrah with Dr. Hazem Shoman.</p>
+                           </div>
+                        </a>
+                         </div>
+
+                     <div class="filterDiv volunteering position-relative card p-0" style="background: #f0f8ff ; border-radius: 18px; width: 480px;">
+                        <a>
+                           <img src="assets/image/volunteering/2.png" alt="portfolio-img1" class="card-img-top img-fluid" style="border-radius: 18px;"> 
+      
+                           <div class="card-body">
+                              <h5 class="card-title text-primary mb-0">Certificate</h5>
+                              <p class="card-text">Dr. Hazem Shoman certificate for appreciation students.</p>
+                           </div>
+                        </a>
+                         </div>
+
             </div>
          </div>
       </section>
@@ -946,15 +685,15 @@
                </div>
                <div class="footer-social-icon">
                   <ul class="mb-0">
-                     <!-- <li class="d-inline-block">
-                        <a href="https://www.behance.net/"><i class="fab fa-behance d-flex align-items-center justify-content-center"></i></a>
-                     </li> -->
+                     <li class="d-inline-block">
+                        <a href="https://www.behance.net/Osama-Sameh"><i class="fab fa-behance d-flex align-items-center justify-content-center"></i></a>
+                     </li>
                      <li class="d-inline-block">
                         <a href="https://www.facebook.com/osamahsameh"><i class="fab fa-facebook d-flex align-items-center justify-content-center"></i></a>
                      </li>
-                     <!-- <li class="d-inline-block">
-                        <a href="https://www.linkedin.com/"><i class="fab fa-linkedin-in d-flex align-items-center justify-content-center"></i></a>
-                     </li> -->
+                     <li class="d-inline-block">
+                        <a href="https://www.linkedin.com/in/osama-sameh-878895278/"><i class="fab fa-linkedin-in d-flex align-items-center justify-content-center"></i></a>
+                     </li>
                   </ul>
                </div>
             </div>
@@ -963,6 +702,227 @@
             </div>
          </div>
       </div>
+      <a id="button"></a>
+      <!-- Modals section -->
+
+                  <!-- Dental-Modal section -->
+                  <!-- Dental-Modal section -->
+
+      <div id="modalDental" class="modal fade" tabindex="-1" style="display: none; z-index: 5" aria-hidden="true">
+         <div class="modal-dialog">
+            <div class="modal-content">
+               <div class="modal-header">
+                  <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true" ><i class="far fa-times"></i></span></button>
+               </div>
+               <div class="modal-body service-model-content">
+                  <h4 class="text-center mt-0"><a href="https://www.behance.net/gallery/192878755/Dental-Scan-I">Dental Scan Project</a></h4>
+                  <figure class="mb-0">
+                     <img src="assets/image/Visual-Identity/Dental Scan/1.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Visual-Identity/Dental Scan/2.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Visual-Identity/Dental Scan/3.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Visual-Identity/Dental Scan/4.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Visual-Identity/Dental Scan/5.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Visual-Identity/Dental Scan/6.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Visual-Identity/Dental Scan/7.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Visual-Identity/Dental Scan/8.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Visual-Identity/Dental Scan/9.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Visual-Identity/Dental Scan/10.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Visual-Identity/Dental Scan/11.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Visual-Identity/Dental Scan/12.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+               </div>
+            </div>
+         </div>
+      </div>
+
+                  <!-- Photo-Manipulation-I-Modal section -->
+                  <!-- Photo-Manipulation-I-Modal section -->
+
+      <div id="modalPhotoManipulationI" class="modal fade" tabindex="-1" style="display: none; z-index: 5" aria-hidden="true">
+         <div class="modal-dialog">
+            <div class="modal-content">
+               <div class="modal-header">
+                  <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true" ><i class="far fa-times"></i></span></button>
+               </div>
+               <div class="modal-body service-model-content">
+                  <h4 class="text-center mt-0"><a href="https://www.behance.net/gallery/193021797/Photo-manipulation">Photo manipulation I Project</a></h4>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation I/1.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation I/2.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation I/3.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation I/4.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation I/5.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation I/6.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation I/7.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation I/8.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation I/9.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation I/10.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation I/11.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation I/12.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation I/13.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation I/14.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation I/15.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+               </div>
+            </div>
+         </div>
+      </div>
+
+                  <!-- Photo-Manipulation-II-Modal section -->
+                  <!-- Photo-Manipulation-II-Modal section -->
+
+      <div id="modalPhotoManipulationII" class="modal fade" tabindex="-1" style="display: none; z-index: 5" aria-hidden="true">
+         <div class="modal-dialog">
+            <div class="modal-content">
+               <div class="modal-header">
+                  <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true" ><i class="far fa-times"></i></span></button>
+               </div>
+               <div class="modal-body service-model-content">
+                  <h4 class="text-center mt-0"><a href="https://www.behance.net/gallery/193022095/Photo-manipulation-2">Photo manipulation II Project</a></h4>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation II/1.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation II/2.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation II/3.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation II/4.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation II/5.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation II/6.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation II/7.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation II/8.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation II/9.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation II/10.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/Photo manipulation II/11.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+               </div>
+            </div>
+         </div>
+      </div>
+
+                  <!-- Animal-Made-With-Blue-Modal section -->
+                  <!-- Animal-Made-With-Blue-Modal section -->
+
+      <div id="modalAnimalMadeWithBlue" class="modal fade" tabindex="-1" style="display: none; z-index: 5" aria-hidden="true">
+         <div class="modal-dialog">
+            <div class="modal-content">
+               <div class="modal-header">
+                  <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true" ><i class="far fa-times"></i></span></button>
+               </div>
+               <div class="modal-body service-model-content">
+                  <h4 class="text-center mt-0">Animal Made With Glow Effects Only</h4>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/animal-made-with-blue/1.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Photo Manipulation/animal-made-with-blue/2.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+               </div>
+            </div>
+         </div>
+      </div>
+
+                  <!-- Tutorials-Modal section -->
+                  <!-- Tutorials-Modal section -->
+
+      <div id="modalTutorials" class="modal fade" tabindex="-1" style="display: none; z-index: 5" aria-hidden="true">
+         <div class="modal-dialog">
+            <div class="modal-content">
+               <div class="modal-header">
+                  <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true" ><i class="far fa-times"></i></span></button>
+               </div>
+               <div class="modal-body service-model-content">
+                  <h4 class="text-center mt-0">Tutorials</h4>
+                  <figure class="mb-0">
+                     <img src="assets/image/Tutorials/1.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Tutorials/2.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Tutorials/3.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Tutorials/4.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Tutorials/5.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+                  <figure class="mb-0">
+                     <img src="assets/image/Tutorials/6.jpg" alt="portfolio-model-img1" class="img-fluid">
+                  </figure>
+               </div>
+            </div>
+         </div>
+      </div>
+
       <!-- weight footer section -->
       <script src="assets/js/wow.js"></script>
       <script>
@@ -973,7 +933,7 @@
       <script src="assets/js/bootstrap.min.js"> </script>
       <script src="assets/js/custom-script.js"> </script>
       <script>
-         filterSelection("all")
+         filterSelection("Visual-Identity")
          function filterSelection(c) {
          var x, i;
          x = document.getElementsByClassName("filterDiv");

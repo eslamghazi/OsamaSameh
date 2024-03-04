@@ -57,8 +57,8 @@ background: linear-gradient(33deg, rgba(242,242,255,1) 0%, rgba(235,249,255,1) 1
     overflow: hidden;
 }
 .header-con{
-    padding-top: 30px;
-    padding-bottom: 30px;
+    padding-top: 8px;
+    padding-bottom: 8px;
 }
 .header-con .nav-item{
     padding: 0 18px;
@@ -371,7 +371,7 @@ background: linear-gradient(33deg, rgba(242,242,255,1) 0%, rgba(235,249,255,1) 1
     font-weight: 600;
     cursor: pointer;   
     display: inline-block;
-    margin: 0 25px;
+    margin: 5px 25px;
 }
   #myBtnContainer button.active_button{
     border-bottom: 4px solid var(--accent);
@@ -844,7 +844,7 @@ background: linear-gradient(33deg, rgba(242,242,255,1) 0%, rgba(235,249,255,1) 1
 .contact-information-content p{
     font-size: 16px;
     line-height: 22px;
-    color: var(--white-color);
+    color: var(--white-color)!important;
     font-family: 'Lato', sans-serif;
 }
 .contact-information ul li{
@@ -1226,7 +1226,7 @@ background: linear-gradient(33deg, rgba(242,242,255,1) 0%, rgba(235,249,255,1) 1
 /***********/
 .fixed-header {
     background: #fff;
-    z-index: 3;
+    z-index: 2;
     transition: top 5s linear;
     padding: 0 !important;
     position: fixed;
@@ -1444,3 +1444,43 @@ background: linear-gradient(33deg, rgba(242,242,255,1) 0%, rgba(235,249,255,1) 1
 }
 
 
+/* Modal Background */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+  }
+  
+  /* Modal Content/Box */
+  .modal-content {
+    background-color: #fefefe;
+    margin: 15% auto; /* 15% from the top and centered */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%; /* Could be more or less, depending on screen size */
+  }
+  
+  /* Close Button */
+  .close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .close:hover,
+  .close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  
+  .modal-backdrop {
+    z-index: -1;
+  }
