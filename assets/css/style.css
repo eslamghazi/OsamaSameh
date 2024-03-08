@@ -1484,3 +1484,7 @@ background: linear-gradient(33deg, rgba(242,242,255,1) 0%, rgba(235,249,255,1) 1
   .modal-backdrop {
     z-index: -1;
   }
+
+  .btn-close.position-absolute.top-0.end-0.p-3 {
+    display: none;
+  }
